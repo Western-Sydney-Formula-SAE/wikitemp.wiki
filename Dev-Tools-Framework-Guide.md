@@ -6,7 +6,7 @@ You always have the option to use the pre-configured virtual servers through the
 
 ### Minnimum Hardware Requirements:
 * CPU: Intel Core 8th Gen or newer / AMD Ryzen 3rd Gen or newer with at least 4+ Cores (**8+ Recommended**)
-* Please note that Apple computers with M-Series chips (M1,M2,M3 etc.) or Intel computers with ARM Chips (i.e. Snapdragon) are NOT supported 
+* Please note that Apple computers with M-Series chips (M1,M2,M3 etc.) or Windows computers with ARM Chips (i.e. Snapdragon) are NOT supported 
 * RAM: 16GB Minnimum (**32GB+ highly recommended**)
 * GPU (for Nvidia TAO/Cuda Tooklkits): Nvidia RTX 2080 Ti / 3070 or better 
 * GPU (for general development / ROS 2): Any GPU (Integrated Graphics is fine)
