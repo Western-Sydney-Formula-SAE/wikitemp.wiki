@@ -44,10 +44,13 @@ docker info
 ```
 docker pull osrf/ros:humble-desktop-full
 ```
-3. Run ROS 2 Humble:
+3. Check that ROS 2 Image pulled:
 ```
-D
+docker images
 ```
+You should see output:
+![image](https://github.com/wrongwright/western-autonomous/assets/59275389/a83753b1-e9de-41a6-b2e2-b41cb90956b4)
+4. Spin up ROS 2 Container
 
 
 ## Install NVIDIA TAO Toolkit
