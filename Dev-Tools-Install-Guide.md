@@ -37,8 +37,9 @@ Note: Docker Desktop is not supported.
 
 ### 3. Pull ROS 2 Humble Image
 **Install Guide**
-1. Open a terminal (Pro-tip use shortcut `Ctrl + Alt + T`) and check that Docker is running using the command `docker info`
-2. 
+1. Open a terminal (shortcut: `Ctrl + Alt + T`) and check that Docker is running using the command `docker info`
+2. Pull ROS 2 Image: ```docker pull osrf/ros:humble-desktop-full```
+sda
 
 ## Install NVIDIA TAO Toolkit
 NVIDIA TAO Toolkit is used for train our Computer Vision Model is a key part of our Perception Module. There are several dependencies which need to be installed first. For
