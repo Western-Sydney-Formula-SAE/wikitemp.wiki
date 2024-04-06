@@ -1,6 +1,6 @@
-## Autonomous Term Dictionary
+# Autonomous Term Dictionary
 
-### Sensors
+## Sensors
 
 * **Cameras:** Multiple cameras, often with varied fields of view, are employed. Cameras can capture a wealth of information like the track's texture, markings and boundaries. Advanced computer vision can help in determining optimal racing lines.
 
