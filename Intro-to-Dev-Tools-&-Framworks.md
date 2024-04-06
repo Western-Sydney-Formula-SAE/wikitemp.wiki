@@ -20,4 +20,4 @@ Normal development platforms which all members are expected to have install and 
 
 Some of the development tools require powerful hardware to operate and are complicated to setup. To allow all members to easily access these tools, we have worked with the IT Team to deploy these tools on dedicated servers at WSU. These servers can be accessed by our team remotely using the Horizon software, which can be installed on any computer. 
 
-If you're keen to install these tools directly on your personal computer, we have detailed installation guides: [Dev Tool Install Guides]( d/Dev-Tools-Install-Guide)
+If you're keen to install these tools directly on your personal computer, we have detailed installation guides: [Dev Tool Install Guides](/Dev-Tools-Install-Guide/)
