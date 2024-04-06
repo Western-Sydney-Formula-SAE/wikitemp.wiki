@@ -1,5 +1,3 @@
-# Testing
-
 When we create software, we're essentially giving a set of instructions for the computer to follow. But how do we know if the computer understands and executes these instructions correctly? This is where testing comes into play.
 
 ## Unit Testing
