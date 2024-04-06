@@ -1,4 +1,4 @@
-# Autonomous Term Dictionary
+Dictionary for commonly used terms in the domain of Autonomous Vehicles
 
 ## Sensors
 
