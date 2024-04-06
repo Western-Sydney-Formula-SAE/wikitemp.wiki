@@ -1,4 +1,4 @@
-# Software Development Languages
+# Programming Languages
 
 ## Python
 
@@ -22,20 +22,21 @@ Choose the guide which best suits your level of experience with programming and 
 Follow the course below if you have no prior experience with programming:
 https://www.youtube.com/watch?v=eWRfhZUzrAc
 
-**Coming from C++**
+### Coming from C++
 
 If you are comfortable coding in C++ this is a good guide to bridge you across to Python:
 
 https://python.pages.doc.ic.ac.uk/cpp/lessons/cpp/01-intro/index.html
 
-Coming from Java
+### Coming from Java
 
 If you are comfortable with Java here are two guides which are helpful in understanding Python
 
 https://blu3r4y.github.io/python-for-java-developers/?print-pdf
 
 https://realpython.com/java-vs-python/
-Test your python knowledge!
+
+## Test your python knowledge!
 
 You should now feel comfortable writing and understanding basic python code. Here are two basic quizzes to test your knowledge, you should be scoring 100% or close to on each one!
 
@@ -43,39 +44,39 @@ https://www.w3schools.com/python/python_quiz.asp
 
 https://pynative.com/basic-python-quiz-for-beginners/
 
-Testing
+# Testing
 
 When we create software, we're essentially giving a set of instructions for the computer to follow. But how do we know if the computer understands and executes these instructions correctly? This is where testing comes into play.
-Unit Testing
 
-What is Unit Testing? Imagine you're building a toy robot. Before you put all its parts together, you'd first make sure each individual part, like an arm or a wheel, works perfectly on its own. That's what unit testing does for software—it checks each small "part" or piece of code (like a function) to ensure it works as expected.
+## Unit Testing
 
-Why use it? By testing each small piece of your software, you can be more confident that all the individual parts are working correctly. This makes it easier to find and fix problems.
-Integration Testing
+**What is Unit Testing?** Imagine you're building a toy robot. Before you put all its parts together, you'd first make sure each individual part, like an arm or a wheel, works perfectly on its own. That's what unit testing does for software—it checks each small "part" or piece of code (like a function) to ensure it works as expected.
 
-What is Integration Testing? Now, let's say all individual parts of your toy robot work fine. The next step is to see if they work well together. Does the arm attach correctly to the body? Does the wheel roll when connected to the motor? Integration testing for software is similar—it checks how different pieces of code work together.
+**Why?** By testing each small piece of your software, you can be more confident that all the individual parts are working correctly. This makes it easier to find and fix problems.
 
-Why use it? Even if individual parts of software work perfectly, we do not know how they will interact with one another once linked together. Integration testing ensures that the whole system works as intended.
-Continous Integration  (CI)
+## Integration Testing
 
-What is CI?
+**What is Integration Testing?** Now, let's say all individual parts of your toy robot work fine. The next step is to see if they work well together. Does the arm attach correctly to the body? Does the wheel roll when connected to the motor? Integration testing for software is similar—it checks how different pieces of code work together.
 
-Continuous Integration is a development practice where code changes are regularly merged to a central repository. After merging, automated tests and builds are run to ensure that these changes don't introduce errors.
+**Why?** Even if individual parts of software work perfectly, we do not know how they will interact with one another once linked together. Integration testing ensures that the whole system works as intended.
+
+## Continous Integration  (CI)
+
+**What is CI?** Continuous Integration is a development practice where code changes are regularly merged to a central repository. After merging, automated tests and builds are run to ensure that these changes don't introduce errors.
 
 Key Elements:
-
-        Frequent Commits: Developers regularly push their changes (multiple times a day).
-        Automated Testing: After each push, tests are automatically run to check for errors.
-        Immediate Feedback: If there's an issue with the new code, the system alerts the developer.
+* Frequent Commits: Developers regularly push their changes (multiple times a day).
+* Automated Testing: After each push, tests are automatically run to check for errors.
+* Immediate Feedback: If there's an issue with the new code, the system alerts the developer.
 
 Why is CI Important?
 
-        Spot Issues Early: By integrating regularly, problems are detected and fixed sooner, making them easier and cheaper to resolve.
-        Consistent Codebase: Everyone's changes are integrated often, ensuring a consistent and updated codebase.
-        Faster Delivery: With a stable codebase and fewer errors, features and fixes can be delivered to users more quickly.
+* Spot Issues Early: By integrating regularly, problems are detected and fixed sooner, making them easier and cheaper to resolve.
+* Consistent Codebase: Everyone's changes are integrated often, ensuring a consistent and updated codebase.
+* Faster Delivery: With a stable codebase and fewer errors, features and fixes can be delivered to users more quickly.
 
 
-Test Driven Development
+## Test Driven Development
 
 ![image](https://github.com/wrongwright/western-autonomous/assets/59275389/d5172de2-51c8-4a57-a4a6-507a0d6c1335)
 
