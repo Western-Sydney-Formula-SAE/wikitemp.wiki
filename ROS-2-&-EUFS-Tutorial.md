@@ -13,7 +13,7 @@ To run graphical applications in Ubuntu under Docker, requires a few more steps 
 ```
 sudo xhost +local:docker
 ```
-2. Now anytime we execute a docker image which requires graphical display, we need to add the following arguments to the command'
+2. Now anytime we execute a docker image which requires graphical output, we need to add the following arguments to the command'
 ```
 --net=host --env DISPLAY=$DISPLAY
 ```
