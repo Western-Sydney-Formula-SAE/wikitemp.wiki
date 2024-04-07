@@ -30,8 +30,7 @@ Why is CI Important?
 
 ## Test Driven Development
 
-![image](https://github.com/wrongwright/western-autonomous/assets/59275389/d5172de2-51c8-4a57-a4a6-507a0d6c1335)
-
+![tdd](https://github.com/wrongwright/western-autonomous/assets/59275389/731fb30e-8e8e-4458-85c1-97d158ad0e8f)
 
 Before writing any code, we first develop relevant unit tests for the code. Each new feature coming down the CI pipeline will have an accompanying set of tests to assert that it is behaving as expected.
 
@@ -40,9 +39,11 @@ What is TDD?
 
 By combining programming, unit test writing and refactoring, TDD is a structuring practice that allows to obtain a clean code, easy to modify and answering the expressed needs which remains the first priority when developing an application. TDD has 3 phases:
 
-    RED. First write a unit test in failure. The impossibility of compiling is a failure.
-    GREEN. Write as soon as possible the production code sufficient to pass this unit test even if it means allowing the “worst” solutions. Of course if a clean and simple solution appears immediately, it must be realized but otherwise it is not serious the code will be improved incrementally during the refactoring phases. The aim here is to obtain as soon as possible the green bar of success of the unit tests.
-    REFACTOR. This phase is often neglected but is essential because it eliminates possible code duplications but also makes it possible to make changes in architecture, factorization, presentation… This refactoring concerns both the production code and the test code and must not modify the external behavior of the program, which is materialized by a test execution bar that remains green.
+**RED** First write a unit test in failure. The impossibility of compiling is a failure.
+
+**GREEN** Write as soon as possible the production code sufficient to pass this unit test even if it means allowing the “worst” solutions. Of course if a clean and simple solution appears immediately, it must be realized but otherwise it is not serious the code will be improved incrementally during the refactoring phases. The aim here is to obtain as soon as possible the green bar of success of the unit tests.
+
+**REFACTOR** This phase is often neglected but is essential because it eliminates possible code duplications but also makes it possible to make changes in architecture, factorization, presentation… This refactoring concerns both the production code and the test code and must not modify the external behavior of the program, which is materialized by a test execution bar that remains green.
 
 The implementation of these 3 phases is done within 5 main stages which constitute the TDD cycle (Figure below).
 
