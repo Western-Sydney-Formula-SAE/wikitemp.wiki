@@ -8,6 +8,6 @@
 
 ## [Dev Tool Install Guide](Dev-Tools-Install-Guide)
 
-## [DRAFT - ROS 2 + EUFS Tutorial](Intro-to-Docker---ROS-2---EUFS-Sim)
+## [DRAFT - ROS 2 & EUFS Tutorial](ROS-2-&-EUFS-Tutorial)
 
 ## [Autonomous Vehicle Dictionary](Autonomous-Vehicle-Dictionary)
