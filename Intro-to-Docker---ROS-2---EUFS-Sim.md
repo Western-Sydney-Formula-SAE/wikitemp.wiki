@@ -21,7 +21,7 @@ sudo xhost +local:docker
 ```
 docker run -it --rm --env DISPLAY=$DISPLAY --net=host osrf/ros:humble-desktop-full
 ```
-As always when running the ROs2 image we want to add the `-it` argument. In this instance we also add the `--rm` argument to tell Docker to delete the container after we close it.
+As always when running a ROs image we want to add the `-it` (interactive) argument. In this instance we also add the `--rm` (remove) argument to tell Docker to delete the container after we close it.
 4. Now let's test out turtlesim!
 ```
 ros2 run turtlesim turtlesim_node
