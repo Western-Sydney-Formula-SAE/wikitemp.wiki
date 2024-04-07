@@ -28,3 +28,6 @@ ros2 run turtlesim turtlesim_node
 ```
 If it ran successfully you should see a little window pop up like this: 
 ![image](https://github.com/wrongwright/western-autonomous/assets/59275389/f39511a1-69a2-41e1-9a28-980192fb7d8c)
+## Running EUFS Sim under ROS 2
+EUFS Sim is an FSAE Autonomous Simulator developed by Edinburgh University FSAE Team. It is based on the popular Gazebo simulator.
+In order to integrate it with the ROS 2 Image, we need to create a volume and pull the EUFS repo from Github into the volume.
