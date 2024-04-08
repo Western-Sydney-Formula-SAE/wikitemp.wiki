@@ -7,9 +7,9 @@ A common theme you will notice is that we use a container platform called Docker
 ## General Development Tools
 Normal development platforms which all members need to install and configure on their personal computer(s):
 
-* IDE - [VSCode recommended](https://code.visualstudio.com/download)
-* Git / [Github Desktop](https://desktop.github.com/) - need a [Github student developer pack](https://education.github.com/pack) (can link to personal Github acc) 
-* [Python (latest version)](https://www.python.org/downloads/) 
+* General Code Editor or Development Environment: [VSCode recommended](https://code.visualstudio.com/download)
+* Git / [Github Desktop](https://desktop.github.com/) - Need a [Github student developer pack](https://education.github.com/pack) (can link to personal Github acc) 
+* Python: [Download latest version](https://www.python.org/downloads/) 
 
 ## Docker
 ### What is Docker?
