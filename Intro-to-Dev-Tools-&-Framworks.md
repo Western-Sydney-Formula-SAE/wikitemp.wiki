@@ -5,11 +5,11 @@ This guide serves as an introduction to all our development tools and frameworks
 A common theme you will notice is that we use a container platform called Docker in which all our tools operate.
 
 ## General Development Tools
-Normal development platforms which all members are expected to have install and configure on their personal computer(s):
+Normal development platforms which all members need to install and configure on their personal computer(s):
 
-    IDE - VSCode recommended
-    Git / Github Desktop - need a [Github student developer pack](https://education.github.com/pack) (can link to personal Github acc)
-    Python
+* IDE - [VSCode recommended](https://code.visualstudio.com/download)
+* Git / [Github Desktop](https://desktop.github.com/) - need a [Github student developer pack](https://education.github.com/pack) (can link to personal Github acc) 
+* [Python (latest version)](https://www.python.org/downloads/) 
 
 ## Docker
 ### What is Docker?
