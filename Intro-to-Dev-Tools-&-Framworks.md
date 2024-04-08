@@ -27,17 +27,37 @@ Additional Concepts (5 min): https://www.youtube.com/watch?v=rIrNIzy6U_g
 
 
 ## Github
-### What is Github
+### What is Github?
+GitHub is a developer platform that allows developers to create, store, manage and share their code. It is based on the Git software, which is a distributed version control system that tracks changes in any set of computer files, usually used for coordinating work among programmers who are collaboratively developing source code during software development. 
 
-### Why we use it
+Github also provides many other project management tools including access control, bug tracking, software feature requests, task management, continuous integration, and wikis for every project.
+
+### Why use Github
+Github provides all the tools necessary to neatly manage the software development lifecycle of our autonomous project. It is the industry standard when working on software in large teams and therefore also teaches members relevant professional skills.
 
 ### Learn:
-Github Basics: https://www.youtube.com/watch?v=HkdAHXoRtos
+Github Basics (10 min): https://www.youtube.com/watch?v=HkdAHXoRtos
 
-Tips 'n Tricks (Advanced): https://www.youtube.com/watch?v=ecK3EnyGD8o
+Advanced Tips 'n Tricks (10 min): https://www.youtube.com/watch?v=ecK3EnyGD8o
 
 ## Special Development Tools:
 
 Some of the development tools require powerful hardware to operate and are complicated to setup. To allow all members to easily access these tools, we have worked with the IT Team to deploy these tools on dedicated servers at WSU. These servers can be accessed by our team remotely using the Horizon software, which can be installed on any computer. 
 
+### ROS 2 (Robot Operating System 2)
+What is it?
+The Robot Operating System (ROS) is a set of software libraries and tools for building robotics applications. From drivers and state-of-the-art algorithms to powerful developer tools, ROS has a plethora of open source tools to rapidly develop robotics projects.
+
+Why use it?
+Provides many powerful and useful features, which enables us to speed up development. Additionally the ROS 2 platform, is well-documented and the underlying architecture is tailored for robotics applications.
+
+### NVIDIA TAO Toolkit
+
+What is TAO Toolkit? 
+Nvidia's Training and Optimization (TAO) toolkit is an neural network development and optimization framework based on the concept of [transfer learning](https://blogs.nvidia.com/blog/2019/02/07/what-is-transfer-learning/) . 
+
+Why use TAO Toolkit? 
+We use TAO Toolkit, because it allows us to rapidly develop and test our object detection and computer vision modules. Additionally, as NVIDIA is a key partner of ours, it allows us to showcase their platform through our work.
+
+## Install Guide:
 If you're keen to install these tools directly on your personal computer, we have detailed installation guides: [ROS 2 & TAO Toolkit Install Guide](ROS-2-&-TAO-Toolkit-Install-Guide)
