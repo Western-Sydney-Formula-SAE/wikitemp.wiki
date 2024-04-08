@@ -1,7 +1,7 @@
 # How to install development and testing tools
 
-Please note this guide is only if you want to use your personal computer for development.  
-You always have the option to use the pre-configured virtual servers through the Server Pool.
+Please note this guide is optional. Only need to follow if you want to use your personal computer for development in ROS 2 & TAO Toolkit. 
+You always have the option to use the pre-configured virtual servers through the Uni Server Pool.
 
 All our development takes place within a Docker environment under Ubuntu 22.04.  
 Follow the steps in each guide sequentially and do NOT skip any steps.
