@@ -59,5 +59,5 @@ Nvidia's Training and Optimization (TAO) toolkit is an neural network developmen
 Why use TAO Toolkit? 
 We use TAO Toolkit, because it allows us to rapidly develop and test our object detection and computer vision modules. Additionally, as NVIDIA is a key partner of ours, it allows us to showcase their platform through our work.
 
-## Install Guide:
+### Install Guide:
 If you're keen to install these tools directly on your personal computer, we have detailed installation guides: [ROS 2 & TAO Toolkit Install Guide](ROS-2-&-TAO-Toolkit-Install-Guide)
