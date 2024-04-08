@@ -18,14 +18,23 @@ Docker is platform that provides the ability to package and run an application i
 ### Why use Docker?
 Docker allows for a consistent environment (hardware & software agnostic) to be setup for software development & testing, thereby guaranteeing that software will operate the same way on any two machines. This is particularly important for mission critical applications like ours, where we need to ensure that when testing, running & compiling our software the outputs are the same and are not influenced by either hardware or software configuration.
 
+### Learn:
+Quick Docker lesson (10 min): https://www.youtube.com/watch?v=gAkwW2tuIqE
+
+More-relaxed lesson (1 hour): https://www.youtube.com/watch?v=pg19Z8LL06w
+
+Additional Concepts (5 min): https://www.youtube.com/watch?v=rIrNIzy6U_g
+
+
 ## Github
 ### What is Github
 
 ### Why we use it
 
-### Watch:
-https://www.youtube.com/watch?v=HkdAHXoRtos
-https://www.youtube.com/watch?v=ecK3EnyGD8o
+### Learn:
+Github Basics: https://www.youtube.com/watch?v=HkdAHXoRtos
+
+Tips 'n Tricks (Advanced): https://www.youtube.com/watch?v=ecK3EnyGD8o
 
 ## Special Development Tools:
 
