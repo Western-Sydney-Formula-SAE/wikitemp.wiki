@@ -1,13 +1,15 @@
-## [Intro to Autonomous Vehicles & Robotics](Introduction-to-Autonomous-Vehicles-&-Robotics)
+## [01. Intro to Autonomous Vehicles & Robotics](Introduction-to-Autonomous-Vehicles-&-Robotics)
 
-## [Intro to Python](Intro-to-Python)
+## [02. Intro to Python](Intro-to-Python)
 
-## [Intro to Dev Tools & Frameworks](Intro-to-Dev-Tools-&-Framworks)
+## [03. Intro to Dev Tools & Frameworks](Intro-to-Dev-Tools-&-Framworks)
 
-## [Intro to Testing](Intro-to-Testing)
+## [04. Intro to Testing](Intro-to-Testing)
 
-## [ROS 2 & TAO Toolkit Install Guide](ROS-2-&-TAO-Toolkit-Install-Guide)
+## [05. ROS 2 & TAO Toolkit Install Guide](ROS-2-&-TAO-Toolkit-Install-Guide)
 
-## [DRAFT - ROS 2 & EUFS Tutorial](ROS-2-&-EUFS-Tutorial)
+## [06. DRAFT - ROS 2 & EUFS Tutorial](ROS-2-&-EUFS-Tutorial)
 
-## [Autonomous Vehicle Dictionary](Autonomous-Vehicle-Dictionary)
+## [07. Autonomous Vehicle Dictionary](Autonomous-Vehicle-Dictionary)
+
+## [08. Intro to GitHub Actions](Intro-to-GitHub-Actions)
