@@ -51,6 +51,8 @@ The Robot Operating System (ROS) is a set of software libraries and tools for bu
 Why use it?
 Provides many powerful and useful features, which enables us to speed up development. Additionally the ROS 2 platform, is well-documented and the underlying architecture is tailored for robotics applications.
 
+[Basic ROS concepts](https://docs.ros.org/en/humble/Concepts/Basic.html) (topics, nodes, actions, etc.)
+
 ### NVIDIA TAO Toolkit
 
 What is TAO Toolkit? 
