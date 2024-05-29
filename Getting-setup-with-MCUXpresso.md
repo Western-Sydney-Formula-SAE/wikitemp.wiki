@@ -4,8 +4,9 @@ This document will guide you through the setup of MCUXpresso and getting setup w
 
 ## Steps
 **1:**
-Go to this Link. 
+Go to this Link: 
 https://www.nxp.com/design/design-center/software/development-software/mcuxpresso-software-and-tools-/mcuxpresso-integrated-development-environment-ide:MCUXpresso-IDE
+
 You will need to create an account with NXP the provider of MCUXpresso. 
 
 **2:** 
@@ -38,6 +39,28 @@ If you are using a different MCU or development board look to your infomation sh
 Apart from these identifiers the rest of the guide will remain consistent for setup of a basic ThreadX RTOS embedded project. 
 
 **7:**
+Once MCUXpresso has finished its install you may be prompted to install drivers. These are necessary so hit Install. 
+These are for drivers concerning ports, USB, and various middlewares so they are needed. 
+
+**8:**
+Once MCUXpresso and all neccessary drivers are installed a Completing the wizard screen will show. 
+Hit Finish 
+
+MCUXpresso is fully installed now and the setup of a new project can begin. 
+
+Upon opening MCUXpresso for the first time you're met with four ooptions in the middle of your screen. 
+   - Download and Install SDK 
+   - Create a New C/C++ Project
+   - Import SDK Examples
+   - Import from Application Code Hub
+
+For this guide we will be selecting **Create a New C/C++ Project** -> go straight to Wizard
+This will open a new window. 
+
+**9:**
+
+
+
 
 
 
