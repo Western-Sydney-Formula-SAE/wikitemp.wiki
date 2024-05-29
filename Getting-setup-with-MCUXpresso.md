@@ -19,3 +19,30 @@ You will be able to select your Operating System version here. This guide will b
 
 **5:** 
 Upon finsihing the download you will have an executable file in your respective downloads folder. 
+
+**6:**
+Open the installer and follow the next few options. 
+    - Agree to EULA 
+    - Next 
+    - Choose Install location
+    - debug driver info. If prompted install accordingly
+    - Select start menu Folder 
+    - Make shortcuts for users
+    - Hit install and wait. Ensure you have a stable internet connection 
+
+**Quick Note** 
+MCUXpresso creates projects for architecture specific MCUs and development boards. This example will continue using the Teensy 4.1 for MCU identifiers
+
+If you are using a different MCU or development board look to your infomation sheet for MCU identifiers and/or on the physical board for an identification code for your choosen MCU. 
+
+Apart from these identifiers the rest of the guide will remain consistent for setup of a basic ThreadX RTOS embedded project. 
+
+**7:**
+
+
+
+
+
+
+
+
