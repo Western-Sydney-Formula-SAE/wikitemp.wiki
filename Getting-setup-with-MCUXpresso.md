@@ -116,5 +116,11 @@ Should be line 78 in tx_port.h comment it out and you should be able to build yo
 
 
 
+This is the end of MCUXpresso setup guide, ThreadX programming and Teensy deployment will be covered in future guides.
+
+
+
+
+
 
 
