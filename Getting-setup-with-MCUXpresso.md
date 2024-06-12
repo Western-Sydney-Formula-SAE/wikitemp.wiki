@@ -61,7 +61,42 @@ This will open a new window.
 It may take some time for the avaliable SDKs to load, when they go select Processors at the top of the list's window. 
 
 Navigate until you find MIMXRT1062xxxxB, this is the processor for the Teensy 4.1. If you're using another processor then select your relevant processor.
+Click: 
+Install -> Select all -> Trust install. 
 
+**10:** 
+Once your processor files are installed the welcome screen should open again. 
+
+From here select **Create a New C/C++ Project** -> Go straight to wizard. 
+
+
+**11:**
+Under the target section on the left hand side of the screen you should see your installed processor in this case **MIMXRT1062xxxxB**
+
+Select this processor and hit next.
+
+
+**12:**
+You should see a new screen now. 
+
+Going left to right. 
+Device Package should be: **MIM SXRT1062DVJ6B**
+Board: No selection since teensy isn't directly supported hence why we build for the processor. 
+Project Type: Pick what is relevant to your project, for this guide choose **C++ Project**
+Project Options: No need to edit this leave as it
+
+
+
+**13:**
+Now we need to include our RTOS files. 
+
+Underneath the project setup options There should be a components area. 
+
+Thread X is under: Operating Systems -> RTOS -> Azure RTOS ThreadX
+
+Select Azure RTOS ThreadX the left hand side box should be blue upon selection. 
+
+If you have any other drivers to include this is the time to find and include them before project creation. 
 
 
 
