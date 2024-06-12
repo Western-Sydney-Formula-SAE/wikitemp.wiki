@@ -99,6 +99,18 @@ Select Azure RTOS ThreadX the left hand side box should be blue upon selection.
 If you have any other drivers to include this is the time to find and include them before project creation. 
 
 
+**14:** 
+Hit finish and wait for your project to be created.
+
+Upon creation you can't build straight away for a C++ project. 
+There will be an issue on build for include tx_user.h 
+Under current understanding this header does nothing so we can safely comment it out. 
+
+
+Navigate to inc under 
+azure-rtos/threadx/ports/cortex_m7/gnu/inc/tx_port.h
+
+Should be line 78 in tx_port.h comment it out and you should be able to build your project
 
 
 
