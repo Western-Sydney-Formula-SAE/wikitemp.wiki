@@ -54,11 +54,13 @@ Upon opening MCUXpresso for the first time you're met with four ooptions in the 
    - Import SDK Examples
    - Import from Application Code Hub
 
-For this guide we will be selecting **Create a New C/C++ Project** -> go straight to Wizard
+For this guide we will be selecting **Download and Install SDKs**
 This will open a new window. 
 
 **9:**
+It may take some time for the avaliable SDKs to load, when they go select Processors at the top of the list's window. 
 
+Navigate until you find MIMXRT1062xxxxB, this is the processor for the Teensy 4.1. If you're using another processor then select your relevant processor.
 
 
 
