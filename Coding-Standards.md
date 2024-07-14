@@ -4,17 +4,28 @@ This guide outlines a set of generic and language specific rules when writing an
 ## General Rules
 1. No recursion, use loops instead. The bounds of a recursive function are not immediately clear. Any other structures which do not have an immediately clear bounds or logic flow should also be avoided, if easier to understand alternatives are available to use. 
 2. All loops must have an upper bound (except for main loop). This is to avoid ever having Mission critical code ending up in an infinite loop.
-3.	Functions should be no longer than 100 lines of text. This does not include comments.
-4.	Functions should define no more than 10 parameters
-5.	Data objects shall be declared at the smallest possible level of scope. Global variables are not allowed. It’s always better to pass in any necessary parameters to the function as it makes it independently testable. [Here are some more reasons why it’s bad practice.](http://wiki.c2.com/?GlobalVariablesAreBad)
-6.	Objected oriented structures such as classes should be avoided in all cases. Core OOP concepts like inheritance and encapsulation create inter-dependencies between functions, making it harder to test individual functions.
-7.	Avoid use dynamic memory (heap) operations (e.g. new, delete) wherever possible. Any small gains in performance are offset by the risks associated with manual memory management.
-8.	When writing mission critical code, always follow the Test-Driven-Development (TDD) methodology.
-9.	Write code with the reader in mind
+3. Functions should be no longer than 100 lines of text. This does not include comments.
+4. Functions should define no more than 10 parameters
+5. Data objects shall be declared at the smallest possible level of scope. Global variables are not allowed. It’s always better to pass in any necessary parameters to the function as it makes it independently testable. [Here are some more reasons why it’s bad practice.](http://wiki.c2.com/?GlobalVariablesAreBad)
+6. Objected oriented structures such as classes should be avoided in all cases. Core OOP concepts like inheritance and encapsulation create inter-dependencies between functions, making it harder to test individual functions.
+7. Avoid use dynamic memory (heap) operations (e.g. new, delete) wherever possible. Any small gains in performance are offset by the risks associated with manual memory management.
+8. When writing mission critical code, always follow the Test-Driven-Development (TDD) methodology.
+9. Write code with the reader in mind
 Our codebase (and most individual components submitted to it) is expected to continue for quite some time. As a result, more time will be spent reading most of our code than writing it. We explicitly choose to optimise for the experience of our average software engineer reading, maintaining, and debugging code in our codebase rather than ease when writing said code.
-
 When something surprising or unusual is happening in a snippet of code (for example, transfer of pointer ownership), leaving textual hints for the reader at the point of use is extremely valuable.
-10.	Be as explicit as possible when defining and passing variables (e.g. when passing parameters to function that will not change, use the const declaration or equivalent)
-11.	Never implicitly convert variables between different types. (e.g. never change a variable from an integer type to a string type)
+10. Be as explicit as possible when defining and passing variables (e.g. when passing parameters to function that will not change, use the const declaration or equivalent)
+11. Never implicitly convert variables between different types. (e.g. never change a variable from an integer type to a string type)
 
 ## C++ Specific Rules
+1. Preprocessor directives shall only be used for #include statements (to include relevant libraries). Do not use #define to define constants etc.
+2. The #define Guard
+All header files should have #define guards to prevent multiple inclusion. The format of the symbol name should be <FILE>_H_.
+#ifndef FOO_ _H_
+#define FOO _H_
+...
+#endif  // FOO _H_
+3. Forward Declarations are not allowed in any codebase. Instead, include the headers you need.
+4. Inline functions are not allowed. This is to ensure maximum readability.
+5. With few exceptions, place code in a namespace. Namespaces should have unique names based on the project name, and possibly its path. Do not use inline namespaces.
+Namespaces subdivide the global scope into distinct, named scopes, and so are useful for preventing name collisions in the global scope. [Read more about namespaces and this rule](https://google.github.io/styleguide/cppguide.html#Namespaces) . 
+6. Do not use using-directives (e.g., using namespace std).
