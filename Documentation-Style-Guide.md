@@ -17,6 +17,22 @@ It supports multiple programming languages including C++, C, Java, Objective-C, 
 
 It generates an HTML-based documentation website, LaTex, RTF, or man-pages, making it an essential tool for projects requiring detailed documentation, especially in collaborative environments and open-source projects.
 
+## Doxygen Special Commands
+Doxygen supports a variety of special commands that enhance the documentation process, making it easier to create detailed and structured documentation directly from annotated source code.</p>
+Here’s a brief overview of some commonly used Doxygen commands:
+
+* `@brief`: Provides a short summary or introduction to a class, method, or function. This is the first thing a reader will see, so it should be concise yet descriptive.
+
+* `@param`: Describes one of the parameters of a function or method. Each parameter requires its own @param tag and should include a description of the function of the parameter.
+* `@return`: Describes what a function or method returns. It should explain the type of the return value and the conditions under which different values might be returned.
+* `@see`: Links to related variables, functions, classes, or files, helping to connect different parts of the documentation.
+* `@note`: Highlights important information about the use of a function or method that users should be aware of.
+* `@warning`: Indicates potential pitfalls or issues to avoid when using a function or method.
+* `@deprecated`: Marks a feature as outdated or deprecated, and if possible, suggests an alternative feature.
+* `@details`: Provides a more detailed description of a function, class, or method, complementing the brief introduction given by `@brief`.</p>
+
+These commands are placed within comment blocks directly in the source code, and Doxygen uses them to generate structured documentation automatically.
+
 ### C / C++ Doxgen Guide
 In C / C++, Doxygen comments generally start with "Qt Style" `/**` and end with `*/`.</p> Alternatively per line comments can be used: `//` (try `///` in VSCode for auto doxygen completion thanks to Intellisense).</p>
 
