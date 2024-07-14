@@ -67,4 +67,32 @@ Here's how you can document Python functions:
 
 def add(a, b):
     return a + b
+```</p>
+
+## Generating HTML Documentation with Doxygen
+To output your documentation as HTML, which is one of the most common formats for viewing Doxygen-generated documentation, follow these steps:</p>
+
+1. Configuration: Ensure you have a Doxygen configuration file (usually named Doxyfile). You can generate a default Doxyfile by running `doxygen -g` in the command line within your project directory.
+
+2. Edit Doxyfile: Open the generated Doxyfile with a text editor. Set or confirm the following settings to enable HTML output:</p>
+
 ```
+GENERATE_HTML = YES
+HTML_OUTPUT = html
+```
+
+This configuration tells Doxygen to generate HTML documentation and output it to a directory called html in your project directory.
+
+Run Doxygen: Execute Doxygen from the command line in your project directory by simply typing:</p>
+
+```
+doxygen
+```
+
+This will process the source files as specified in your Doxyfile and generate HTML documentation in the html directory.
+
+View Documentation: Open the index.html file in the html directory with any web browser to view your generated documentation. This file serves as the entry point to the rest of the documentation, providing links to various classes, files, and pages created by Doxygen.
+
+Customization: To customize the appearance or structure of the HTML output, you can modify additional HTML-related settings in the Doxyfile, such as HTML_HEADER, HTML_FOOTER, and HTML_STYLESHEET, allowing you to align the documentation appearance with your project's branding or style guidelines.</p>
+
+By incorporating these sections into your style guide, you can help your team members effectively utilize Doxygen to create well-documented, easy-to-navigate HTML documentation for your projects.
