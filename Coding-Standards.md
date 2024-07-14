@@ -14,7 +14,7 @@ These rules help ensure code is easily maintainable and includes industry standa
 6. **Objected oriented structures such as classes should be avoided in all cases**. Core OOP concepts like inheritance and encapsulation create inter-dependencies between functions, making it harder to test individual functions.
 7. **Never implicitly convert variables between different types**. (e.g. never change a variable from an `integer` type to a `string` type)
 8. Avoid use of dynamic memory (heap) operations after initalisation. The reason is simple: memory allocators, such as `malloc`, and garbage collectors often have unpredictable behaviour that can significantly impact performance.</p>
-A notable class of coding errors also stems from mishandling of memory allocation and free routines: forgetting to free memory or continuing to use memory after it was freed, attempting to allocate more memory than physically available, overstepping boundaries on allocated memory etc.</p>
+A notable class of coding errors also stems from mishandling of memory allocation and free routines: forgetting to free memory or continuing to use memory after it was freed, attempting to allocate more memory than physically available, overstepping boundaries on allocated memory etc.<br /><br />
 Forcing all applications to live within a fixed, pre-allocated, area of memory can eliminate many of these
 problems and make it easier to verify memory use.
 9. When writing mission critical code, always follow the Test-Driven-Development (TDD) methodology.
