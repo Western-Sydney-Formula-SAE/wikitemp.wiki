@@ -1,5 +1,5 @@
 <details>
-<summary><h3>Onboarding</h3></summary>
+<summary><h2>Onboarding</h2></summary>
 
 ### [Intro to Autonomous Vehicles & Robotics](Introduction-to-Autonomous-Vehicles-&-Robotics)
 ### [Intro to Python](Intro-to-Python)
