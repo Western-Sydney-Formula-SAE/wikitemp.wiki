@@ -20,6 +20,7 @@ When something surprising or unusual is happening in a snippet of code (for exam
 1. Preprocessor directives shall only be used for #include statements (to include relevant libraries). Do not use #define to define constants etc.
 2. The #define Guard
 All header files should have #define guards to prevent multiple inclusion. The format of the symbol name should be <FILE>_H_.
+
     #ifndef FOO_ _H_
     #define FOO _H_
     ...
