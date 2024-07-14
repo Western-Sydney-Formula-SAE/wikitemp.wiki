@@ -15,7 +15,7 @@ These rules help ensure code is easily maintainable and includes industry standa
 8. Avoid use of dynamic memory (heap) operations (e.g. `new`, `delete`) wherever possible. Any small gains in performance are offset by the risks associated with manual memory management.
 9. When writing mission critical code, always follow the Test-Driven-Development (TDD) methodology.
 10. Write code with the reader in mind
-Our codebase (and most individual components submitted to it) is expected to continue for quite some time. As a result, more time will be spent reading most of our code than writing it. We explicitly choose to optimise for the experience of our average software engineer reading, maintaining, and debugging code in our codebase rather than ease when writing said code.
+Our codebase (and most individual components submitted to it) is expected to continue for quite some time. As a result, more time will be spent reading most of our code than writing it. <br />We explicitly choose to optimise for the experience of our average software engineer reading, maintaining, and debugging code in our codebase rather than ease when writing said code.
 When something surprising or unusual is happening in a snippet of code (for example, transfer of pointer ownership), leaving textual hints for the reader at the point of use is extremely valuable.
 11. Be as explicit as possible when defining and passing variables (e.g. when passing parameters to function that will not change, use the `const` declaration or equivalent)
 
@@ -35,7 +35,7 @@ All header files should have #define guards to prevent multiple inclusion. The f
 
 4. Inline functions are not allowed. This is to ensure maximum readability.
 5. The return value of non-void functions must be checked by each calling function, and the validity of parameters must be checked inside each function. 
-The only exception to this is where the response to an error would be no different than the response to success, hence there is little point in explicitly checking a return value. This is often the case with calls to `printf` or `close` for example.
+<br /> The only exception to this is where the response to an error would be no different than the response to success, hence there is little point in explicitly checking a return value. This is often the case with calls to `printf` or `close` for example.
 6. With few exceptions, place code in a namespace. Namespaces should have unique names based on the project name, and possibly its path. Do not use inline namespaces.
-Namespaces subdivide the global scope into distinct, named scopes, and so are useful for preventing name collisions in the global scope. [Read more about namespaces and this rule](https://google.github.io/styleguide/cppguide.html#Namespaces) . 
+<br /> Namespaces subdivide the global scope into distinct, named scopes, and so are useful for preventing name collisions in the global scope. [Read more about namespaces and this rule](https://google.github.io/styleguide/cppguide.html#Namespaces) . 
 7. Do not use using-directives (e.g., `using namespace std`). This is to avoid clashes of functions from different namespaces with the same identifier.
