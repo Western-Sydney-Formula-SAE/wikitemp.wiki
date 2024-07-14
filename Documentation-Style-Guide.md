@@ -14,10 +14,12 @@ Examples when _not_ to comment:
 ## What is Doxygen?
 Doxygen is a documentation generator, a tool designed to create comprehensive documentation from annotated source code.</p>
 It supports multiple programming languages including C++, C, Java, Objective-C, Python, and others. Doxygen extracts documentation from source code comments formatted in a way that Doxygen can parse.</p>
+
 It generates an HTML-based documentation website, LaTex, RTF, or man-pages, making it an essential tool for projects requiring detailed documentation, especially in collaborative environments and open-source projects.
 
 ### C / C++ Doxgen Guide
-n C++, Doxygen comments generally start with `/**` and end with `*/`. Alternatively per line comments can be used: `//` (try `///` in VSCode for auto doxygen completion thanks to Intellisense).
+In C / C++, Doxygen comments generally start with `/**` and end with `*/`.</p> Alternatively per line comments can be used: `//` (try `///` in VSCode for auto doxygen completion thanks to Intellisense).</p>
+
 Below is a basic example of documenting a function:
 
 ```
