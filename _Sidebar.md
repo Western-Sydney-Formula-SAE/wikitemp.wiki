@@ -22,7 +22,7 @@
 </details>
 
 <details>
-<summary><h2>Applied Intelligence Systems Documentation</h2></summary>
+<summary><h3>High Level Systems Documentation</h3></summary>
   
 </details>
 
