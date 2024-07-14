@@ -30,4 +30,4 @@ All header files should have #define guards to prevent multiple inclusion. The f
 4. Inline functions are not allowed. This is to ensure maximum readability.
 5. With few exceptions, place code in a namespace. Namespaces should have unique names based on the project name, and possibly its path. Do not use inline namespaces.
 Namespaces subdivide the global scope into distinct, named scopes, and so are useful for preventing name collisions in the global scope. [Read more about namespaces and this rule](https://google.github.io/styleguide/cppguide.html#Namespaces) . 
-6. Do not use using-directives (e.g., using namespace std).
+6. Do not use using-directives (e.g., `using namespace std`).
