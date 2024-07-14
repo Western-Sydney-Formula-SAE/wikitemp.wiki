@@ -67,8 +67,8 @@ Here's how you can document Python functions:
 
 def add(a, b):
     return a + b
-``` </p>
-
+```
+</p>
 ## Generating HTML Documentation with Doxygen
 To output your documentation as HTML, which is one of the most common formats for viewing Doxygen-generated documentation, follow these steps:</p>
 
