@@ -13,7 +13,7 @@ These rules help ensure code is easily maintainable and includes industry standa
 [Here are some more reasons why it’s bad practice.](http://wiki.c2.com/?GlobalVariablesAreBad)
 6. **Objected oriented structures such as classes should be avoided in all cases**. Core OOP concepts like inheritance and encapsulation create inter-dependencies between functions, making it harder to test individual functions.
 7. **Never implicitly convert variables between different types**. (e.g. never change a variable from an `integer` type to a `string` type)
-8. Avoid use of dynamic memory (heap) operations (e.g. `new`, `delete`) wherever possible. Any small gains in performance are offset by the risks associated with manual memory management.
+8. Avoid use of dynamic memory (heap) operations (e.g. `new`, `delete`) during runtime whenever possible. Any small gains in performance are offset by the risks associated with manual memory management.
 9. When writing mission critical code, always follow the Test-Driven-Development (TDD) methodology.
 10. Write code with the reader in mind
 Our codebase (and most individual components submitted to it) is expected to continue for quite some time. As a result, more time will be spent reading most of our code than writing it.</p>
