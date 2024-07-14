@@ -11,13 +11,13 @@
 ### [Intro to GitHub Actions](Intro-to-GitHub-Actions)
 ### [Intro to ROS 2 & EUFS](ROS-2-&-EUFS-Tutorial)
 ### [ROS 2 & TAO Toolkit Install Guide](ROS-2-&-TAO-Toolkit-Install-Guide)
+### [Setup ROS Humble on Jetson](Setup-ROS-Humble-on-the-Jetson-via-Docker)  
 </details><details>
 <summary><h2>Core Systems Documentation</h2></summary>
 
 ### [Sequence Of Operations for Vehicle Start ](Sequence-Of-Operations-for-Start)
 </details><details>
 <summary><h3>High Level Systems Documentation</h3></summary>
-  
 </details>
 
 ## [Autonomous Vehicle Dictionary](Autonomous-Vehicle-Dictionary)
