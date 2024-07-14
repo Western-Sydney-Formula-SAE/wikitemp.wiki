@@ -19,7 +19,7 @@ Our codebase (and most individual components submitted to it) is expected to con
 When something surprising or unusual is happening in a snippet of code (for example, transfer of pointer ownership), leaving textual hints for the reader at the point of use is extremely valuable.
 11. Be as explicit as possible when defining and passing variables (e.g. when passing parameters to function that will not change, use the `const` declaration or equivalent)
 
-## C++ Specific Rules
+## C / C++ Specific Rules
 1. Preprocessor directives shall only be used for `#include` statements (to include relevant libraries). Do not use #define to define constants etc.
 
 2. The `#define` Guard
@@ -34,6 +34,7 @@ All header files should have #define guards to prevent multiple inclusion. The f
 3. Forward Declarations are not allowed in any codebase. Instead, include the headers you need.
 
 4. Inline functions are not allowed. This is to ensure maximum readability.
-5. With few exceptions, place code in a namespace. Namespaces should have unique names based on the project name, and possibly its path. Do not use inline namespaces.
+5. The return value of non-void functions must be checked by each calling function, and the validity of parameters must be checked inside each function. The only exception to this is where the response to an error would be no different than the response to success, hence there is little point in explicitly checking a return value. This is often the case with calls to `printf` or `close` for example.
+6. With few exceptions, place code in a namespace. Namespaces should have unique names based on the project name, and possibly its path. Do not use inline namespaces.
 Namespaces subdivide the global scope into distinct, named scopes, and so are useful for preventing name collisions in the global scope. [Read more about namespaces and this rule](https://google.github.io/styleguide/cppguide.html#Namespaces) . 
-6. Do not use using-directives (e.g., `using namespace std`).
+7. Do not use using-directives (e.g., `using namespace std`). This is to avoid clashes of functions from different namespaces with the same identifier.
