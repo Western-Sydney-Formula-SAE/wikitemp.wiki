@@ -2,7 +2,7 @@
 
 
 <details>
-<summary>## Intro to Autonomous Team</summary>
+## Intro to Autonomous Team
 ## [Intro to Autonomous Vehicles & Robotics](Introduction-to-Autonomous-Vehicles-&-Robotics)
 </details>
 
