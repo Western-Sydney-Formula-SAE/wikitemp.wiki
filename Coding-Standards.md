@@ -35,7 +35,6 @@ All header files should have #define guards to prevent multiple inclusion. The f
 
 4. Inline functions are not allowed. This is to ensure maximum readability.
 5. The return value of non-void functions must be checked by each calling function, and the validity of parameters must be checked inside each function. 
-
 The only exception to this is where the response to an error would be no different than the response to success, hence there is little point in explicitly checking a return value. This is often the case with calls to `printf` or `close` for example.
 6. With few exceptions, place code in a namespace. Namespaces should have unique names based on the project name, and possibly its path. Do not use inline namespaces.
 Namespaces subdivide the global scope into distinct, named scopes, and so are useful for preventing name collisions in the global scope. [Read more about namespaces and this rule](https://google.github.io/styleguide/cppguide.html#Namespaces) . 
