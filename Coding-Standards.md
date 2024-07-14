@@ -25,7 +25,7 @@ All header files should have #define guards to prevent multiple inclusion. The f
 #define FOO _H_
 ...
 #endif  // FOO _H_
-```sh
+```
 
 3. Forward Declarations are not allowed in any codebase. Instead, include the headers you need.
 4. Inline functions are not allowed. This is to ensure maximum readability.
