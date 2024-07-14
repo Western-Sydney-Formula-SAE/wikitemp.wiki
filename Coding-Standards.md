@@ -17,8 +17,8 @@ These rules help ensure code is easily maintainable and includes industry standa
 9. When writing mission critical code, always follow the Test-Driven-Development (TDD) methodology.
 10. Write code with the reader in mind
 Our codebase (and most individual components submitted to it) is expected to continue for quite some time. As a result, more time will be spent reading most of our code than writing it.</p>
-We explicitly choose to optimise for the experience of our average software engineer reading, maintaining, and debugging code in our codebase rather than ease when writing said code.</p>
-When something surprising or unusual is happening in a snippet of code (for example, transfer of pointer ownership), leaving textual hints for the reader at the point of use is extremely valuable.
+We explicitly choose to optimise for the experience of our average software engineer reading, maintaining, and debugging code in our codebase rather than ease when writing said code.
+</p> When something surprising or unusual is happening in a snippet of code (for example, transfer of pointer ownership), leaving textual hints for the reader at the point of use is extremely valuable.
 11. Be as explicit as possible when defining and passing variables (e.g. when passing parameters to function that will not change, use the `const` declaration or equivalent)
 
 ## C / C++ Specific Rules
