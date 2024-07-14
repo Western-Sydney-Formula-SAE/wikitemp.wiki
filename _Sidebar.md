@@ -1,10 +1,10 @@
 <details>
-<summary><h2>Onboarding</h2></summary>
-## [Intro to Autonomous Vehicles & Robotics](Introduction-to-Autonomous-Vehicles-&-Robotics)
+<summary><h3>Onboarding</h3></summary>
 
-  ## [Intro to Python](Intro-to-Python)
-  ## [Intro to Dev Tools & Frameworks](Intro-to-Dev-Tools-&-Framworks)
-  ## [Intro to Testing](Intro-to-Testing)
+  ### [Intro to Autonomous Vehicles & Robotics](Introduction-to-Autonomous-Vehicles-&-Robotics)
+  ### [Intro to Python](Intro-to-Python)
+  ### [Intro to Dev Tools & Frameworks](Intro-to-Dev-Tools-&-Framworks)
+  ### [Intro to Testing](Intro-to-Testing)
 </details>
 
 <details>
