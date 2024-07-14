@@ -2,8 +2,14 @@
 
 
 <details>
-## Intro to Autonomous Team
-## [Intro to Autonomous Vehicles & Robotics](Introduction-to-Autonomous-Vehicles-&-Robotics)
+<summary>Intro to Autonomous Team</summary>
+  
+  ## [Intro to Autonomous Vehicles & Robotics](Introduction-to-Autonomous-Vehicles-&-Robotics)
+  1. Foo
+  2. Bar
+     * Baz
+     * Qux
+
 </details>
 
 ## [Intro to Python](Intro-to-Python)
