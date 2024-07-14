@@ -23,6 +23,6 @@
 ### [Basics of Motion Control](Basics-of-Motion-Control)
 </details>
 
-### [Coding Standards](Coding-Standards)
-### [Documentation Style Guide](Documentation-Style-Guide)
+## [Coding Standards](Coding-Standards)
+## [Documentation Style Guide](Documentation-Style-Guide)
 ## [Autonomous Vehicle Dictionary](Autonomous-Vehicle-Dictionary)
