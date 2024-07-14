@@ -5,7 +5,6 @@ These rules help ensure code is easily maintainable and includes industry standa
 
 ## General Rules
 1. **No recursion allowed**, use loops instead. The bounds of a recursive function are not immediately clear. Any other structures which do not have an immediately clear bounds or logic flow should also be avoided, if easier to understand alternatives are available to use.
- 
 2. **All loops must have an upper bound** (except for main loop). This is to avoid ever having Mission critical code ending up in an infinite loop.
 3. **Functions should be no longer than 100 lines** of text. This does not include comments.
 4. **Functions should define no more than 10 parameters**
