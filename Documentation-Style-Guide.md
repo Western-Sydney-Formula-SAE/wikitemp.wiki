@@ -83,7 +83,7 @@ HTML_OUTPUT = html
 
 This configuration tells Doxygen to generate HTML documentation and output it to a directory called html in your project directory.
 
-Run Doxygen: Execute Doxygen from the command line in your project directory by simply typing:</p>
+3. Run Doxygen: Execute Doxygen from the command line in your project directory by simply typing:</p>
 
 ```
 doxygen
@@ -91,8 +91,6 @@ doxygen
 
 This will process the source files as specified in your Doxyfile and generate HTML documentation in the html directory.
 
-View Documentation: Open the index.html file in the html directory with any web browser to view your generated documentation. This file serves as the entry point to the rest of the documentation, providing links to various classes, files, and pages created by Doxygen.
-
-Customization: To customize the appearance or structure of the HTML output, you can modify additional HTML-related settings in the Doxyfile, such as HTML_HEADER, HTML_FOOTER, and HTML_STYLESHEET, allowing you to align the documentation appearance with your project's branding or style guidelines.</p>
+4. View Documentation: Open the index.html file in the html directory with any web browser to view your generated documentation. This file serves as the entry point to the rest of the documentation, providing links to various classes, files, and pages created by Doxygen.</p>
 
 By incorporating these sections into your style guide, you can help your team members effectively utilize Doxygen to create well-documented, easy-to-navigate HTML documentation for your projects.
