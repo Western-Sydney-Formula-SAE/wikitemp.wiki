@@ -16,8 +16,11 @@
 <summary><h2>Core Systems</h2></summary>
 
 ### [Sequence Of Operations for Vehicle Start ](Sequence-Of-Operations-for-Start)
+### [Getting Started with MCUExpresso](Getting-setup-with-MCUXpresso)
 </details><details>
 <summary><h2>Intelligent Systems</h2></summary>
+
+### [Basics of Motion Control](Basics-of-Motion-Control)
 </details>
 
 ## [Autonomous Vehicle Dictionary](Autonomous-Vehicle-Dictionary)
