@@ -91,7 +91,7 @@ doxygen
 
 This will process the source files as specified in your Doxyfile and generate HTML documentation in the html directory.
 
-4. View Documentation: Open the index.html file in the html directory with any web browser to view your generated documentation.</p>
+4. View Documentation: Open the index.html file in the html directory with any web browser to view your generated documentation.\
 This file serves as the entry point to the rest of the documentation, providing links to various classes, files, and pages created by Doxygen.</p>
 
 By incorporating these sections into your style guide, you can help your team members effectively utilize Doxygen to create well-documented, easy-to-navigate HTML documentation for your projects.
