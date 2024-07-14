@@ -18,7 +18,7 @@ It supports multiple programming languages including C++, C, Java, Objective-C, 
 It generates an HTML-based documentation website, LaTex, RTF, or man-pages, making it an essential tool for projects requiring detailed documentation, especially in collaborative environments and open-source projects.
 
 ### C / C++ Doxgen Guide
-In C / C++, Doxygen comments generally start with `/**` and end with `*/`.</p> Alternatively per line comments can be used: `//` (try `///` in VSCode for auto doxygen completion thanks to Intellisense).</p>
+In C / C++, Doxygen comments generally start with "Qt Style" `/**` and end with `*/`.</p> Alternatively per line comments can be used: `//` (try `///` in VSCode for auto doxygen completion thanks to Intellisense).</p>
 
 Below is a basic example of documenting a function:
 
@@ -40,7 +40,7 @@ int add(int a, int b) {
 Use @brief for a concise summary and @param and @return to describe parameters and return values, respectively.</p>
 
 ### Python Doxygen Guide
-For Python, Doxygen can parse Javadoc-style comments with certain adjustments.
+For Python, Doxygen can parse "Javadoc-style" comments with certain adjustments.
 Here's how you can document Python functions:
 
 ```
