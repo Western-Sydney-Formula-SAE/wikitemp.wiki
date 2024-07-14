@@ -5,8 +5,6 @@
 ### [Intro to Python](Intro-to-Python)
 ### [Intro to Dev Tools & Frameworks](Intro-to-Dev-Tools-&-Framworks)
 ### [Intro to Testing](Intro-to-Testing)
-</details>
-<details>
 <summary><h2>Dev Tools and Frameworks</h2></summary>
 
 ## [Intro to GitHub Actions](Intro-to-GitHub-Actions)
@@ -22,4 +20,5 @@
 <summary><h3>High Level Systems Documentation</h3></summary>
   
 </details>
+
 ## [Autonomous Vehicle Dictionary](Autonomous-Vehicle-Dictionary)
