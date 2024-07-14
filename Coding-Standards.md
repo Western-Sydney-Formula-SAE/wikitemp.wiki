@@ -2,8 +2,8 @@
 This guide outlines a set of generic and language specific rules when writing any code. These rules help ensure code is easily maintainable and includes industry standards for writing reliable code in mission critical applications.
 
 ## General Rules
-1.	No recursion, use loops instead. The bounds of a recursive function are not immediately clear. Any other structures which do not have an immediately clear bounds or logic flow should also be avoided, if easier to understand alternatives are available to use. 
-2.	All loops must have an upper bound (except for main loop). This is to avoid ever having Mission critical code ending up in an infinite loop.
+1. No recursion, use loops instead. The bounds of a recursive function are not immediately clear. Any other structures which do not have an immediately clear bounds or logic flow should also be avoided, if easier to understand alternatives are available to use. 
+2. All loops must have an upper bound (except for main loop). This is to avoid ever having Mission critical code ending up in an infinite loop.
 3.	Functions should be no longer than 100 lines of text. This does not include comments.
 4.	Functions should define no more than 10 parameters
 5.	Data objects shall be declared at the smallest possible level of scope. Global variables are not allowed. It’s always better to pass in any necessary parameters to the function as it makes it independently testable. [Here are some more reasons why it’s bad practice.](http://wiki.c2.com/?GlobalVariablesAreBad)
