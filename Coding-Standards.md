@@ -20,13 +20,12 @@ When something surprising or unusual is happening in a snippet of code (for exam
 1. Preprocessor directives shall only be used for #include statements (to include relevant libraries). Do not use #define to define constants etc.
 2. The #define Guard
 All header files should have #define guards to prevent multiple inclusion. The format of the symbol name should be <FILE>_H_.
-```sh
+```
 #ifndef FOO_ _H_
 #define FOO _H_
 ...
 #endif  // FOO _H_
-```sh
-
+```
 3. Forward Declarations are not allowed in any codebase. Instead, include the headers you need.
 4. Inline functions are not allowed. This is to ensure maximum readability.
 5. With few exceptions, place code in a namespace. Namespaces should have unique names based on the project name, and possibly its path. Do not use inline namespaces.
