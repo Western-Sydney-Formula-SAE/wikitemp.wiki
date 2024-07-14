@@ -30,6 +30,7 @@ Below is a basic example of documenting a function:
  * @param b Second integer to add.
  * @return Sum of a and b.
  */
+
 int add(int a, int b) {
     return a + b;
 }
@@ -37,12 +38,15 @@ int add(int a, int b) {
 Use @brief for a concise summary and @param and @return to describe parameters and return values, respectively.</p>
 
 ### Python Doxygen Guide
-For Python, Doxygen can parse Javadoc-style comments with certain adjustments. Here's how you can document Python functions:
+For Python, Doxygen can parse Javadoc-style comments with certain adjustments.
+Here's how you can document Python functions:
+
 ```
 ## @brief A function to add two numbers.
 #  @param a The first number.
 #  @param b The second number.
 #  @return The sum of the two numbers.
+
 def add(a, b):
     return a + b
 ```
