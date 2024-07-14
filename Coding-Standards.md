@@ -30,6 +30,7 @@ All header files should have #define guards to prevent multiple inclusion. The f
 ...
 #endif  // FOO _H_
 ```
+
 3. Forward Declarations are not allowed in any codebase. Instead, include the headers you need.
 4. Inline functions are not allowed. This is to ensure maximum readability.
 5. With few exceptions, place code in a namespace. Namespaces should have unique names based on the project name, and possibly its path. Do not use inline namespaces.
