@@ -1,0 +1,1 @@
+This document serves as a guide when writing and documenting code. It includes a list of generic and language specific rules. These rules help ensure code is easily maintainable and includes industry standards for writing reliable code in mission critical applications.
