@@ -22,7 +22,6 @@
 * React to signal failures by immediately activating EBS to prevent uncontrolled behavior.
 ## 5. Autonomous System Status (ASS)
 * Defines vehicle's internal status based on ASB, TS, R2D state.
-* Sequence: AS transitions from Off to Ready to Driving states based on ASB and TS status, with a safety delay before moving.
 * Sequence:
 1. Off: AS is inactive; safe to approach when ASMS is off and TS is deactivated.
 2. Ready: ASMS on, TS activated; a 5-second safety delay is enforced before movement.
