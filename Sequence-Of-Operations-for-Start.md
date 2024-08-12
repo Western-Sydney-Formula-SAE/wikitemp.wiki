@@ -23,9 +23,9 @@
 ## 5. Autonomous System Status (ASS)
 * Defines vehicle's internal status based on ASB, TS, R2D state.
 * Sequence:
-1. Off: AS is inactive; safe to approach when ASMS is off and TS is deactivated.
-2. Ready: ASMS on, TS activated; a 5-second safety delay is enforced before movement.
-3. Driving: Vehicle begins its mission after the safety delay.
+1. AS Off: AS is inactive; safe to approach when ASMS is off and TS is deactivated.
+2. AS Ready: ASMS on, TS activated; a 5-second safety delay is enforced before movement.
+3. AS Driving: Vehicle begins its mission after the safety delay.
 ## 6. Autonomous System Status Indicator (ASSI)
 * Reflects current AS status for team members and officials.
 * LED lights indicating AS status, sound generator for Emergency state.
