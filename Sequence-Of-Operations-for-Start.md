@@ -1,5 +1,5 @@
 
-## 1. Remote Emergency Systema (RES)
+## 1. Remote Emergency System (RES)
 * Ensures safety by allowing remote shutdown and activation of the Emergency Brake System (EBS).
 * Consists of a remote device connected to onboard receiver unit, hardwired to the shutdown circuit.
 * Sequence:
@@ -11,7 +11,7 @@
 * Components: Autonomous System Master Switch (ASMS), EBS, TS activation button.
 * Sequence:
  1. Manual Mode: ASMS off, ASB not energized, EBS not activated.
- 2. Autonomous Mode:if  ASMS on AND  EBS energized →  TS activation by ASR via external button.
+ 2. Autonomous Mode: if  ASMS on AND  EBS energized →  TS activation by ASR via external button.
  3. Closing SDC activates TS, ensuring brake system functionality.
 ## 3. Autonomous System Master Switch (ASMS)
 * Safely deactivates all AS actuators
@@ -22,7 +22,11 @@
 * React to signal failures by immediately activating EBS to prevent uncontrolled behavior.
 ## 5. Autonomous System Status (ASS)
 * Defines vehicle's internal status based on ASB, TS, R2D state.
-* Sequence: AS transitions from Off to Ready to Driving states based on ASB and TS status, with a safety delay before moving. *** WIP
+* Sequence: AS transitions from Off to Ready to Driving states based on ASB and TS status, with a safety delay before moving.
+* Sequence:
+1. Off: AS is inactive; safe to approach when ASMS is off and TS is deactivated.
+2. Ready: ASMS on, TS activated; a 5-second safety delay is enforced before movement.
+3. Driving: Vehicle begins its mission after the safety delay.
 ## 6. Autonomous System Status Indicator (ASSI)
 * Reflects current AS status for team members and officials.
 * LED lights indicating AS status, sound generator for Emergency state.
@@ -35,7 +39,10 @@
 ## 8. Autonomous System Brake (ASB) [to be reviewed]
 * Controls autonomous brake actuation, ensures emergency braking.
 * Components: Emergency Brake System (EBS), redundant system, mechanical part.
-
+* Sequence:
+1. Supervisor initializes system checks.
+2. ASB monitors for failures.
+3. EBS activates upon failure, with possible redundant system engagement.
 
 
 
