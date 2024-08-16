@@ -1,47 +1,50 @@
 
 ## 1. Remote Emergency System (RES)
-* Ensures safety by allowing remote shutdown and activation of the Emergency Brake System (EBS).
-* Consists of a remote device connected to onboard receiver unit, hardwired to the shutdown circuit.
-* Sequence:
-1. Pressing RES shutdown button or signal loss activates EBS.
-2. Go-signal received via RES after a safety delay of five seconds activates Ready-to-drive (R2D) mode.
+* **Purpose:** A safety feature in driverless vehicles that allows the vehicle to be safely stopped by remotely cutting power and activating the brakes in emergencies.
+* **Form:** A remote device connected to an on-board receiver unit 
+* **Process:** 
+1. When triggered, either by pressing a button or due to signal loss, the RES deactivates the vehicle’s main power (Tractive System) and engages the Emergency Brake System (EBS) to bring the vehicle to a halt.
 ## 2. Shutdown Circuit (SDC)
-* Controls Tractive System (TS) activation
-* Ensures safety checks before vehicle movement.
-* Components: Autonomous System Master Switch (ASMS), EBS, TS activation button.
-* Sequence:
- 1. Manual Mode: ASMS off, ASB not energized, EBS not activated.
- 2. Autonomous Mode: if  ASMS on AND  EBS energized →  TS activation by ASR via external button.
- 3. Closing SDC activates TS, ensuring brake system functionality.
+* **Purpose:** Controls the Tractive System (TS) and ensures all safety-critical checks are passed before activating the TS.
+* **Form:** A hardware control line
+* **Process:**
+1. Manual Mode: Verifies ASMS is off and ASB is not energized to prevent accidental EBS activation during manual driving.
+2. Autonomous Mode: Confirms ASMS is on and EBS is energized before allowing TS activation via the ASR's external button.
+3. Opening the SDC: A critical safety operation that shuts down the TS and activates the EBS, ensuring a safe vehicle state.
 ## 3. Autonomous System Master Switch (ASMS)
-* Safely deactivates all AS actuators
-* Controls actuator supply.
-* Hardwired (non-programmable) so that all actuators can be safely de-activated
-* Sequence: Kept off whenever possible to prevent unintended actuation during manual driving or maintenance.
+* **Purpose:** Ensures that all actuators of the Autonomous System (AS) can be safely deactivated.
+* **Form:** Additional master switch that is a hardwired, non-programmable component
+* **Process:** 
+1. Should be kept in the "Off" position whenever possible to prevent unintended actuation of the steering or braking systems during manual driving, maintenance, or in case of software issues.
 ## 4. System Critical Signals (SCS)
-* React to signal failures by immediately activating EBS to prevent uncontrolled behavior.
+* **Purpose:** Detect and respond to any critical issues by transitioning the system to a safe state
+* **Form:** Various signals monitored by the system
+* **Process:** 
+1. Monitor SCS continuously for failures.
+2. Engage EBS immediately upon failure detection.
 ## 5. Autonomous System Status (ASS)
-* Defines vehicle's internal status based on ASB, TS, R2D state.
-* Sequence:
+* **Purpose:** Monitors and displays the vehicle's state to ensure safety through real-time updates​.
+* **Form:** A software function
+* **Process:**
 1. AS Off: AS is inactive; safe to approach when ASMS is off and TS is deactivated.
 2. AS Ready: ASMS on, TS activated; a 5-second safety delay is enforced before movement.
 3. AS Driving: Vehicle begins its mission after the safety delay.
 ## 6. Autonomous System Status Indicator (ASSI)
-* Reflects current AS status for team members and officials.
-* LED lights indicating AS status, sound generator for Emergency state.
-* Checked during technical inspection for correct illumination, visibility, and sound level.
+* **Purpose:** Communicate the current operational status of the autonomous vehicle to team members, officials, and anyone nearby.
+* **Form:** LED lights indicating AS status, sound generator for Emergency state.
 ## 7. Autonomous Mission Indicator (AMI)
-* Indicates selected autonomous mission.
+* **Purpose:** Displays the selected autonomous mission to ensure correct operation before the vehicle starts​.
 * The dashboard will be repurposed for something from electrical??** Follow Up
 
 
 ## 8. Autonomous System Brake (ASB) [to be reviewed]
-* Controls autonomous brake actuation, ensures emergency braking.
-* Components: Emergency Brake System (EBS), redundant system, mechanical part.
-* Sequence:
+* **Purpose:** Controls autonomous brake actuation, ensures emergency braking.
+* **Form:** Emergency Brake System (EBS), redundant system, mechanical part, supervisor.
+* **Process:**
 1. Supervisor initializes system checks.
 2. ASB monitors for failures.
 3. EBS activates upon failure, with possible redundant system engagement.
 
+![start operations v2 drawio](https://github.com/user-attachments/assets/f1b3c8f1-4cd4-472b-b6d8-a81869475520)
 
 
