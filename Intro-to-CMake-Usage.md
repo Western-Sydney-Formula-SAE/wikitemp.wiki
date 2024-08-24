@@ -30,7 +30,7 @@ add_subdirectory(CAN)
 add_subdirectory(VCU)
 ```
 
-3.  The child directories of `src/` and `external`'s CMakeLists.txt has declares the dependencies for each executable and library.
+3.  The child directories of `src/` and `external`'s CMakeLists.txt declares the dependencies for each executable and library.
 
 ```
 set(VCULib
