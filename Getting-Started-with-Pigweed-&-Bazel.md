@@ -1,4 +1,4 @@
-Follow the instructions here to install Bazel and Pigweed (Linux or Mac OS recomended):
+Follow the instructions here to install Pigweed and Bazel (Linux or Mac OS recommended):
 
 [Install Pigweed](https://pigweed.dev/docs/get_started/install_bazel.html)
 
