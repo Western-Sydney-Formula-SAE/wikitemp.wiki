@@ -5,11 +5,14 @@
 Make sure to install the VS Code extension for Pigweed as well. 
 
 
-### 2. Look at the examples provided on the Pigweed website (Sense) to get a feel for the platform and understand how it operates
 
-### 3. ??????
+### 2. Understand the function and purpo
 
-### 4. Profit.
+### 3. Look at the examples provided on the Pigweed website (Sense) to get a feel for the platform and understand how it operates
+
+### 4. Read about how to [manage a Pigweed build using Bazel or CMake](https://pigweed.dev/build_system.html)
+
+### 5. Profit.
 
 
 
